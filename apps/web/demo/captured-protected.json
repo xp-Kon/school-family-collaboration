@@ -1,0 +1,1242 @@
+{
+  "capturedAt": "2026-11-23T13:37:30.881Z",
+  "actors": {
+    "actors": [
+      {
+        "key": "student-a",
+        "displayName": "林小禾",
+        "role": "student",
+        "schoolName": "晨光实验学校"
+      },
+      {
+        "key": "student-b",
+        "displayName": "赵小溪",
+        "role": "student",
+        "schoolName": "远山学校"
+      },
+      {
+        "key": "protector-a",
+        "displayName": "保护专员甲",
+        "role": "protector",
+        "schoolName": "晨光实验学校"
+      },
+      {
+        "key": "protector-a2",
+        "displayName": "保护专员乙",
+        "role": "protector",
+        "schoolName": "晨光实验学校"
+      },
+      {
+        "key": "protector-reader-a",
+        "displayName": "个案协助人员",
+        "role": "protector",
+        "schoolName": "晨光实验学校"
+      },
+      {
+        "key": "protector-b",
+        "displayName": "远山保护专员",
+        "role": "protector",
+        "schoolName": "远山学校"
+      }
+    ]
+  },
+  "data": {
+    "student-a": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000001",
+          "displayName": "林小禾",
+          "role": "student"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000001",
+        "schoolName": "晨光实验学校",
+        "studentId": "30000000-0000-4000-8000-000000000001",
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": false,
+        "canManageAccess": false
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000001",
+              "displayName": "林小禾",
+              "role": "student"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "schoolName": "晨光实验学校",
+            "studentId": "30000000-0000-4000-8000-000000000001",
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": false,
+            "canManageAccess": false
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员",
+                "canReceive": false
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "40000000-0000-4000-8000-000000000001",
+                "displayName": "陈老师"
+              },
+              {
+                "id": "40000000-0000-4000-8000-000000000002",
+                "displayName": "林家长"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002001",
+                "schoolId": "10000000-0000-4000-8000-000000000001",
+                "version": 1,
+                "status": "waiting",
+                "nextAction": "await_staff",
+                "statement": "最近在班里被同学起了外号，我很难过，希望有人帮我处理。",
+                "submittedAt": "2026-11-21T06:06:53.146Z",
+                "updatedAt": "2026-11-21T06:06:53.146Z",
+                "receivedAt": null,
+                "owner": null,
+                "staffing": "waiting",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002101",
+                    "kind": "statement",
+                    "text": "最近在班里被同学起了外号，我很难过，希望有人帮我处理。",
+                    "createdAt": "2026-11-21T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": false,
+                "canReadIdentity": false,
+                "accessGrants": []
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002002",
+                "schoolId": "10000000-0000-4000-8000-000000000001",
+                "version": 2,
+                "status": "in_progress",
+                "nextAction": "follow_up",
+                "statement": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                "submittedAt": "2026-11-16T06:06:53.146Z",
+                "updatedAt": "2026-11-20T06:06:53.146Z",
+                "receivedAt": "2026-11-17T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000003",
+                  "displayName": "保护专员甲"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002102",
+                    "kind": "statement",
+                    "text": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                    "createdAt": "2026-11-16T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": false,
+                "canReadIdentity": false,
+                "accessGrants": []
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002003",
+                "schoolId": "10000000-0000-4000-8000-000000000001",
+                "version": 3,
+                "status": "review_pending",
+                "nextAction": "review_outcome",
+                "statement": "午休时有人故意把我的书碰到地上，还笑了。",
+                "submittedAt": "2026-11-10T06:06:53.146Z",
+                "updatedAt": "2026-11-19T06:06:53.146Z",
+                "receivedAt": "2026-11-11T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000003",
+                  "displayName": "保护专员甲"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002105",
+                    "kind": "statement",
+                    "text": "午休时有人故意把我的书碰到地上，还笑了。",
+                    "createdAt": "2026-11-10T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002108",
+                    "kind": "response",
+                    "text": "这几天没有再发生，我愿意继续观察。",
+                    "createdAt": "2026-11-19T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": false,
+                "canReadIdentity": false,
+                "accessGrants": []
+              }
+            ],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002001": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002001",
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "version": 1,
+            "status": "waiting",
+            "nextAction": "await_staff",
+            "statement": "最近在班里被同学起了外号，我很难过，希望有人帮我处理。",
+            "submittedAt": "2026-11-21T06:06:53.146Z",
+            "updatedAt": "2026-11-21T06:06:53.146Z",
+            "receivedAt": null,
+            "owner": null,
+            "staffing": "waiting",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002101",
+                "kind": "statement",
+                "text": "最近在班里被同学起了外号，我很难过，希望有人帮我处理。",
+                "createdAt": "2026-11-21T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": false,
+            "canReadIdentity": false,
+            "accessGrants": []
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002002": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002002",
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "version": 2,
+            "status": "in_progress",
+            "nextAction": "follow_up",
+            "statement": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+            "submittedAt": "2026-11-16T06:06:53.146Z",
+            "updatedAt": "2026-11-20T06:06:53.146Z",
+            "receivedAt": "2026-11-17T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000003",
+              "displayName": "保护专员甲"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002102",
+                "kind": "statement",
+                "text": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                "createdAt": "2026-11-16T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": false,
+            "canReadIdentity": false,
+            "accessGrants": []
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002003": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002003",
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "version": 3,
+            "status": "review_pending",
+            "nextAction": "review_outcome",
+            "statement": "午休时有人故意把我的书碰到地上，还笑了。",
+            "submittedAt": "2026-11-10T06:06:53.146Z",
+            "updatedAt": "2026-11-19T06:06:53.146Z",
+            "receivedAt": "2026-11-11T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000003",
+              "displayName": "保护专员甲"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002105",
+                "kind": "statement",
+                "text": "午休时有人故意把我的书碰到地上，还笑了。",
+                "createdAt": "2026-11-10T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002108",
+                "kind": "response",
+                "text": "这几天没有再发生，我愿意继续观察。",
+                "createdAt": "2026-11-19T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": false,
+            "canReadIdentity": false,
+            "accessGrants": []
+          }
+        }
+      }
+    },
+    "student-b": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000002",
+          "displayName": "赵小溪",
+          "role": "student"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000002",
+        "schoolName": "远山学校",
+        "studentId": "30000000-0000-4000-8000-000000000004",
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": false,
+        "canManageAccess": false
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000002",
+              "displayName": "赵小溪",
+              "role": "student"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000002",
+            "schoolName": "远山学校",
+            "studentId": "30000000-0000-4000-8000-000000000004",
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": false,
+            "canManageAccess": false
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000006",
+                "displayName": "远山保护专员",
+                "canReceive": true
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "60000000-0000-4000-8000-000000000006",
+                "displayName": "远山保护专员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002004",
+                "schoolId": "10000000-0000-4000-8000-000000000002",
+                "version": 4,
+                "status": "appealed",
+                "nextAction": "consider_appeal",
+                "statement": "体育课后有同学推我，我希望学校重新了解情况。",
+                "submittedAt": "2026-11-02T06:06:53.146Z",
+                "updatedAt": "2026-11-20T06:06:53.146Z",
+                "receivedAt": "2026-11-03T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000006",
+                  "displayName": "远山保护专员"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002109",
+                    "kind": "statement",
+                    "text": "体育课后有同学推我，我希望学校重新了解情况。",
+                    "createdAt": "2026-11-02T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002111",
+                    "kind": "response",
+                    "text": "我不太认可这个处理，因为对方没有说明以后怎么做。",
+                    "createdAt": "2026-11-14T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002112",
+                    "kind": "appeal",
+                    "text": "希望重新讨论后续约定，并请对方明确不再推人。",
+                    "createdAt": "2026-11-20T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": false,
+                "canReadIdentity": false,
+                "accessGrants": []
+              }
+            ],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/cases/80000000-0000-4000-8000-000000002004": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002004",
+            "schoolId": "10000000-0000-4000-8000-000000000002",
+            "version": 4,
+            "status": "appealed",
+            "nextAction": "consider_appeal",
+            "statement": "体育课后有同学推我，我希望学校重新了解情况。",
+            "submittedAt": "2026-11-02T06:06:53.146Z",
+            "updatedAt": "2026-11-20T06:06:53.146Z",
+            "receivedAt": "2026-11-03T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000006",
+              "displayName": "远山保护专员"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002109",
+                "kind": "statement",
+                "text": "体育课后有同学推我，我希望学校重新了解情况。",
+                "createdAt": "2026-11-02T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002111",
+                "kind": "response",
+                "text": "我不太认可这个处理，因为对方没有说明以后怎么做。",
+                "createdAt": "2026-11-14T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002112",
+                "kind": "appeal",
+                "text": "希望重新讨论后续约定，并请对方明确不再推人。",
+                "createdAt": "2026-11-20T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": false,
+            "canReadIdentity": false,
+            "accessGrants": []
+          }
+        }
+      }
+    },
+    "protector-a": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000003",
+          "displayName": "保护专员甲",
+          "role": "protector"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000001",
+        "schoolName": "晨光实验学校",
+        "studentId": null,
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": true,
+        "canManageAccess": true
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000003",
+              "displayName": "保护专员甲",
+              "role": "protector"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "schoolName": "晨光实验学校",
+            "studentId": null,
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": true,
+            "canManageAccess": true
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员",
+                "canReceive": false
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "40000000-0000-4000-8000-000000000001",
+                "displayName": "陈老师"
+              },
+              {
+                "id": "40000000-0000-4000-8000-000000000002",
+                "displayName": "林家长"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002002",
+                "schoolId": "10000000-0000-4000-8000-000000000001",
+                "version": 2,
+                "status": "in_progress",
+                "nextAction": "follow_up",
+                "statement": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                "submittedAt": "2026-11-16T06:06:53.146Z",
+                "updatedAt": "2026-11-20T06:06:53.146Z",
+                "receivedAt": "2026-11-17T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000003",
+                  "displayName": "保护专员甲"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002102",
+                    "kind": "statement",
+                    "text": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                    "createdAt": "2026-11-16T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002103",
+                    "kind": "observation",
+                    "text": "已分别与班主任和两名在场同学沟通，初步了解事情经过。",
+                    "createdAt": "2026-11-18T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000003"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002104",
+                    "kind": "protection_action",
+                    "text": "已安排双方在保护专员陪同下当面沟通，并约定一周后回访。",
+                    "createdAt": "2026-11-20T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000003"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": true,
+                "canReadIdentity": true,
+                "accessGrants": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002201",
+                    "actorId": "60000000-0000-4000-8000-000000000003",
+                    "displayName": "保护专员甲",
+                    "permission": "write",
+                    "purpose": "case_support",
+                    "expiresAt": "2026-11-24T12:37:29.832Z",
+                    "revokedAt": null,
+                    "version": 1
+                  }
+                ]
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002003",
+                "schoolId": "10000000-0000-4000-8000-000000000001",
+                "version": 3,
+                "status": "review_pending",
+                "nextAction": "review_outcome",
+                "statement": "午休时有人故意把我的书碰到地上，还笑了。",
+                "submittedAt": "2026-11-10T06:06:53.146Z",
+                "updatedAt": "2026-11-19T06:06:53.146Z",
+                "receivedAt": "2026-11-11T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000003",
+                  "displayName": "保护专员甲"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002105",
+                    "kind": "statement",
+                    "text": "午休时有人故意把我的书碰到地上，还笑了。",
+                    "createdAt": "2026-11-10T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002106",
+                    "kind": "observation",
+                    "text": "已查看午休值班记录，并和值班教师核对时间。",
+                    "createdAt": "2026-11-13T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000003"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002107",
+                    "kind": "review",
+                    "text": "已与相关学生和家长沟通，班级增加午休巡视。",
+                    "createdAt": "2026-11-18T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000003"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002108",
+                    "kind": "response",
+                    "text": "这几天没有再发生，我愿意继续观察。",
+                    "createdAt": "2026-11-19T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000001"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": true,
+                "canReadIdentity": true,
+                "accessGrants": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002202",
+                    "actorId": "60000000-0000-4000-8000-000000000003",
+                    "displayName": "保护专员甲",
+                    "permission": "write",
+                    "purpose": "case_support",
+                    "expiresAt": "2026-11-24T12:37:29.832Z",
+                    "revokedAt": null,
+                    "version": 1
+                  }
+                ]
+              }
+            ],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/intake-queue?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002001",
+                "version": 1,
+                "submittedAt": "2026-11-21T06:06:53.146Z",
+                "staffing": "waiting"
+              }
+            ],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002002": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002002",
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "version": 2,
+            "status": "in_progress",
+            "nextAction": "follow_up",
+            "statement": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+            "submittedAt": "2026-11-16T06:06:53.146Z",
+            "updatedAt": "2026-11-20T06:06:53.146Z",
+            "receivedAt": "2026-11-17T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000003",
+              "displayName": "保护专员甲"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002102",
+                "kind": "statement",
+                "text": "课间有同学反复拿我的文具，我说了不要，他还是拿。",
+                "createdAt": "2026-11-16T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002103",
+                "kind": "observation",
+                "text": "已分别与班主任和两名在场同学沟通，初步了解事情经过。",
+                "createdAt": "2026-11-18T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000003"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002104",
+                "kind": "protection_action",
+                "text": "已安排双方在保护专员陪同下当面沟通，并约定一周后回访。",
+                "createdAt": "2026-11-20T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000003"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": true,
+            "canReadIdentity": true,
+            "accessGrants": [
+              {
+                "id": "80000000-0000-4000-8000-000000002201",
+                "actorId": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "permission": "write",
+                "purpose": "case_support",
+                "expiresAt": "2027-12-31T00:00:00.000Z",
+                "revokedAt": null,
+                "version": 1
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002002/identity-access": {
+          "status": 200,
+          "body": {
+            "studentId": "30000000-0000-4000-8000-000000000001",
+            "displayName": "林小禾"
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002003": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002003",
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "version": 3,
+            "status": "review_pending",
+            "nextAction": "review_outcome",
+            "statement": "午休时有人故意把我的书碰到地上，还笑了。",
+            "submittedAt": "2026-11-10T06:06:53.146Z",
+            "updatedAt": "2026-11-19T06:06:53.146Z",
+            "receivedAt": "2026-11-11T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000003",
+              "displayName": "保护专员甲"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002105",
+                "kind": "statement",
+                "text": "午休时有人故意把我的书碰到地上，还笑了。",
+                "createdAt": "2026-11-10T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002106",
+                "kind": "observation",
+                "text": "已查看午休值班记录，并和值班教师核对时间。",
+                "createdAt": "2026-11-13T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000003"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002107",
+                "kind": "review",
+                "text": "已与相关学生和家长沟通，班级增加午休巡视。",
+                "createdAt": "2026-11-18T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000003"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002108",
+                "kind": "response",
+                "text": "这几天没有再发生，我愿意继续观察。",
+                "createdAt": "2026-11-19T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000001"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": true,
+            "canReadIdentity": true,
+            "accessGrants": [
+              {
+                "id": "80000000-0000-4000-8000-000000002202",
+                "actorId": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "permission": "write",
+                "purpose": "case_support",
+                "expiresAt": "2027-12-31T00:00:00.000Z",
+                "revokedAt": null,
+                "version": 1
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases/80000000-0000-4000-8000-000000002003/identity-access": {
+          "status": 200,
+          "body": {
+            "studentId": "30000000-0000-4000-8000-000000000001",
+            "displayName": "林小禾"
+          }
+        }
+      }
+    },
+    "protector-a2": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000004",
+          "displayName": "保护专员乙",
+          "role": "protector"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000001",
+        "schoolName": "晨光实验学校",
+        "studentId": null,
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": true,
+        "canManageAccess": true
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000004",
+              "displayName": "保护专员乙",
+              "role": "protector"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "schoolName": "晨光实验学校",
+            "studentId": null,
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": true,
+            "canManageAccess": true
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员",
+                "canReceive": false
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "40000000-0000-4000-8000-000000000001",
+                "displayName": "陈老师"
+              },
+              {
+                "id": "40000000-0000-4000-8000-000000000002",
+                "displayName": "林家长"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/intake-queue?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002001",
+                "version": 1,
+                "submittedAt": "2026-11-21T06:06:53.146Z",
+                "staffing": "waiting"
+              }
+            ],
+            "nextCursor": null
+          }
+        }
+      }
+    },
+    "protector-reader-a": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000005",
+          "displayName": "个案协助人员",
+          "role": "protector"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000001",
+        "schoolName": "晨光实验学校",
+        "studentId": null,
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": false,
+        "canManageAccess": false
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000005",
+              "displayName": "个案协助人员",
+              "role": "protector"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000001",
+            "schoolName": "晨光实验学校",
+            "studentId": null,
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": false,
+            "canManageAccess": false
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙",
+                "canReceive": true
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员",
+                "canReceive": false
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "40000000-0000-4000-8000-000000000001",
+                "displayName": "陈老师"
+              },
+              {
+                "id": "40000000-0000-4000-8000-000000000002",
+                "displayName": "林家长"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000003",
+                "displayName": "保护专员甲"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000004",
+                "displayName": "保护专员乙"
+              },
+              {
+                "id": "60000000-0000-4000-8000-000000000005",
+                "displayName": "个案协助人员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000001/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [],
+            "nextCursor": null
+          }
+        }
+      }
+    },
+    "protector-b": {
+      "session": {
+        "actor": {
+          "id": "60000000-0000-4000-8000-000000000006",
+          "displayName": "远山保护专员",
+          "role": "protector"
+        },
+        "schoolId": "10000000-0000-4000-8000-000000000002",
+        "schoolName": "远山学校",
+        "studentId": null,
+        "csrfToken": "demo-protected-csrf-token",
+        "canReceive": true,
+        "canManageAccess": true
+      },
+      "responses": {
+        "/session": {
+          "status": 200,
+          "body": {
+            "actor": {
+              "id": "60000000-0000-4000-8000-000000000006",
+              "displayName": "远山保护专员",
+              "role": "protector"
+            },
+            "schoolId": "10000000-0000-4000-8000-000000000002",
+            "schoolName": "远山学校",
+            "studentId": null,
+            "csrfToken": "demo-protected-csrf-token",
+            "canReceive": true,
+            "canManageAccess": true
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/policy": {
+          "status": 200,
+          "body": {
+            "version": "synthetic-protection-v1",
+            "synthetic": true,
+            "confidentialityNotice": "仅获个案授权的保护人员可查看正文；被涉及人员被排除。身份仅在保护响应必要时经记录理由查看。请勿填写真实姓名、联系方式或其他可识别信息。",
+            "availabilityNotice": "本服务没有全天值守或即时通知承诺。等待接收不代表已处理；人员不可用或授权到期会显示无法值守。",
+            "emergencyGuidance": "如有即时危险，不要等待平台回复；请立即联系当地紧急服务或可信任的现场成年人。",
+            "staff": [
+              {
+                "id": "60000000-0000-4000-8000-000000000006",
+                "displayName": "远山保护专员",
+                "canReceive": true
+              }
+            ],
+            "involvedPeople": [
+              {
+                "id": "60000000-0000-4000-8000-000000000006",
+                "displayName": "远山保护专员"
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/cases?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [
+              {
+                "id": "80000000-0000-4000-8000-000000002004",
+                "schoolId": "10000000-0000-4000-8000-000000000002",
+                "version": 4,
+                "status": "appealed",
+                "nextAction": "consider_appeal",
+                "statement": "体育课后有同学推我，我希望学校重新了解情况。",
+                "submittedAt": "2026-11-02T06:06:53.146Z",
+                "updatedAt": "2026-11-20T06:06:53.146Z",
+                "receivedAt": "2026-11-03T06:06:53.146Z",
+                "owner": {
+                  "id": "60000000-0000-4000-8000-000000000006",
+                  "displayName": "远山保护专员"
+                },
+                "staffing": "assigned",
+                "entries": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002109",
+                    "kind": "statement",
+                    "text": "体育课后有同学推我，我希望学校重新了解情况。",
+                    "createdAt": "2026-11-02T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002110",
+                    "kind": "review",
+                    "text": "已访谈在场学生并记录，原处理为双方口头道歉。",
+                    "createdAt": "2026-11-12T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000006"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002111",
+                    "kind": "response",
+                    "text": "我不太认可这个处理，因为对方没有说明以后怎么做。",
+                    "createdAt": "2026-11-14T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  },
+                  {
+                    "id": "80000000-0000-4000-8000-000000002112",
+                    "kind": "appeal",
+                    "text": "希望重新讨论后续约定，并请对方明确不再推人。",
+                    "createdAt": "2026-11-20T06:06:53.159Z",
+                    "authorId": "60000000-0000-4000-8000-000000000002"
+                  }
+                ],
+                "historyTruncated": false,
+                "canWrite": true,
+                "canManageAccess": true,
+                "canReadIdentity": true,
+                "accessGrants": [
+                  {
+                    "id": "80000000-0000-4000-8000-000000002203",
+                    "actorId": "60000000-0000-4000-8000-000000000006",
+                    "displayName": "远山保护专员",
+                    "permission": "write",
+                    "purpose": "case_support",
+                    "expiresAt": "2026-11-24T12:37:29.832Z",
+                    "revokedAt": null,
+                    "version": 1
+                  }
+                ]
+              }
+            ],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/intake-queue?limit=20": {
+          "status": 200,
+          "body": {
+            "items": [],
+            "nextCursor": null
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/cases/80000000-0000-4000-8000-000000002004": {
+          "status": 200,
+          "body": {
+            "id": "80000000-0000-4000-8000-000000002004",
+            "schoolId": "10000000-0000-4000-8000-000000000002",
+            "version": 4,
+            "status": "appealed",
+            "nextAction": "consider_appeal",
+            "statement": "体育课后有同学推我，我希望学校重新了解情况。",
+            "submittedAt": "2026-11-02T06:06:53.146Z",
+            "updatedAt": "2026-11-20T06:06:53.146Z",
+            "receivedAt": "2026-11-03T06:06:53.146Z",
+            "owner": {
+              "id": "60000000-0000-4000-8000-000000000006",
+              "displayName": "远山保护专员"
+            },
+            "staffing": "assigned",
+            "entries": [
+              {
+                "id": "80000000-0000-4000-8000-000000002109",
+                "kind": "statement",
+                "text": "体育课后有同学推我，我希望学校重新了解情况。",
+                "createdAt": "2026-11-02T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002110",
+                "kind": "review",
+                "text": "已访谈在场学生并记录，原处理为双方口头道歉。",
+                "createdAt": "2026-11-12T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000006"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002111",
+                "kind": "response",
+                "text": "我不太认可这个处理，因为对方没有说明以后怎么做。",
+                "createdAt": "2026-11-14T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              },
+              {
+                "id": "80000000-0000-4000-8000-000000002112",
+                "kind": "appeal",
+                "text": "希望重新讨论后续约定，并请对方明确不再推人。",
+                "createdAt": "2026-11-20T06:06:53.159Z",
+                "authorId": "60000000-0000-4000-8000-000000000002"
+              }
+            ],
+            "historyTruncated": false,
+            "canWrite": true,
+            "canManageAccess": true,
+            "canReadIdentity": true,
+            "accessGrants": [
+              {
+                "id": "80000000-0000-4000-8000-000000002203",
+                "actorId": "60000000-0000-4000-8000-000000000006",
+                "displayName": "远山保护专员",
+                "permission": "write",
+                "purpose": "case_support",
+                "expiresAt": "2027-12-31T00:00:00.000Z",
+                "revokedAt": null,
+                "version": 1
+              }
+            ]
+          }
+        },
+        "/schools/10000000-0000-4000-8000-000000000002/cases/80000000-0000-4000-8000-000000002004/identity-access": {
+          "status": 200,
+          "body": {
+            "studentId": "30000000-0000-4000-8000-000000000004",
+            "displayName": "赵小溪"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "school-family-collaboration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "scripts": {
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:web": "vite build --config apps/web/vite.config.ts",
+    "build": "npm run build:server && npm run typecheck:web && npm run build:web",
+    "typecheck:web": "tsc -p apps/web/tsconfig.json --noEmit",
+    "typecheck:tests": "tsc -p tests/tsconfig.json",
+    "dev": "node scripts/dev.mjs",
+    "seed:demo": "node scripts/seed-demo.mjs",
+    "test": "npm run build:server && node scripts/test.mjs",
+    "test:e2e": "npm run build:server && node scripts/e2e.mjs",
+    "test:e2e:fast": "node scripts/e2e.mjs",
+    "verify": "npm run build && npm run typecheck:tests && npm test && npm run test:e2e",
+    "sbom": "npm sbom --sbom-format cyclonedx",
+    "dev:demo": "vite --config apps/web/vite.demo.config.ts",
+    "build:demo": "vite build --config apps/web/vite.demo.config.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "12.5.1",
+    "@nestjs/core": "12.5.1",
+    "@nestjs/platform-express": "12.5.1",
+    "@tiptap/extension-highlight": "3.35.0",
+    "@tiptap/extension-image": "3.35.0",
+    "@tiptap/extension-table": "3.35.0",
+    "@tiptap/extension-text-align": "3.35.0",
+    "@tiptap/extension-text-style": "3.35.0",
+    "@tiptap/extensions": "3.35.0",
+    "@tiptap/pm": "3.35.0",
+    "@tiptap/react": "3.35.0",
+    "@tiptap/starter-kit": "3.35.0",
+    "cookie-parser": "1.4.7",
+    "helmet": "8.3.0",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/cookie-parser": "1.4.10",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "embedded-postgres": "17.11.0-beta.19",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}

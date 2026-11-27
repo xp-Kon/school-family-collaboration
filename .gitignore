@@ -1,0 +1,33 @@
+node_modules/
+dist/
+.local/
+.worktrees/
+.qoder/
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+
+# skill CLI per-agent views
+/.agents/
+/.claude/
+/agent/
+
+# Qoder Sites generated descriptor (tool-owned, contains private bindings)
+*.qoder.site
+
+# pi 本地工具状态（reviewer 开关与审查报告，属个人机器配置，不入库）
+/.pi/review-config.json
+/.pi/reviews/
+
+# 技能 CLI 生成物，不入库
+/skills-lock.json
+
+# Python cache and local temp files
+__pycache__/
+*.pyc
+/.tmp/

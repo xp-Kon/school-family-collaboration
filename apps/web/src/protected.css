@@ -1,0 +1,41 @@
+.protected-app { min-height: 100vh; overflow-wrap: anywhere; }
+.protected-topbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; padding: 22px max(24px, calc((100vw - 1280px) / 2)); background: var(--paper); border-bottom: 1px solid var(--line); }
+.protected-topbar strong { font-size: 24px; }
+.protected-topbar .eyebrow { margin-bottom: 4px; }
+/* 限宽 1280 */
+.protected-main { max-width: 1280px; margin: 0 auto; padding: 32px 24px 64px; }
+.protected-main > .stage-note { max-width: 880px; margin-bottom: 24px; }
+.protected-main > .login-card { max-width: 680px; margin: 32px auto; }
+.protected-session, .protected-policy, .protected-queue { margin-bottom: 24px; }
+.protected-session h1 { margin-bottom: 10px; }
+.protected-session .fine-print { margin-top: 0; }
+.protected-session form { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+.protected-session .check-label { margin: 0; }
+.protected-text { white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal; }
+.protected-policy h3 { margin-top: 18px; }
+.protected-policy .fine-print { margin-bottom: 0; }
+.protected-list { list-style: none; padding: 0; margin: 18px 0; }
+.protected-list > li { border-top: 1px solid var(--line); padding: 20px 0; }
+.protected-list > li:last-child { padding-bottom: 0; }
+.protected-list h4 { margin-bottom: 8px; }
+.protected-list small { display: block; }
+.protected-app .protected-meta dt { width: auto; min-width: 65px; }
+.protected-app .protected-meta dd { min-width: 0; }
+/* 修正手机上 select 被撑宽 */
+.protected-app input, .protected-app select, .protected-app textarea { min-width: 0; max-width: 100%; }
+.protected-app select { text-overflow: ellipsis; }
+.protected-app select[multiple] { min-height: 150px; padding-right: 12px; }
+.protected-app .action-feedback { margin-bottom: 22px; }
+.protected-app .action-feedback:empty { margin-bottom: 0; }
+.protected-app .badge { white-space: normal; }
+.protected-entry { margin-top: 22px; }
+@media (max-width: 760px) {
+  .protected-topbar { padding: 20px; align-items: flex-start; }
+  .protected-main { padding: 24px 20px 45px; }
+  .protected-app .detail-toolbar { flex-wrap: wrap; }
+  .protected-app .detail-toolbar button { white-space: normal; }
+  .protected-app .protected-meta > div { flex-wrap: wrap; gap: 4px 12px; }
+  .protected-app .protected-toolbar .button-row { justify-content: flex-start; }
+  .protected-app .pagination { flex-wrap: wrap; }
+  .protected-app .check-label { min-width: 0; }
+}
