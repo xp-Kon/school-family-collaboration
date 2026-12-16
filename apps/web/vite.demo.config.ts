@@ -13,6 +13,8 @@ const manualChunks = (id: string): string | undefined => {
 // 演示站起在 5175
 export default defineConfig({
   root: fileURLToPath(new URL('./demo', import.meta.url)),
+  // 使用相对路径，便于部署到 GitHub Pages 项目站点（/repo/）或自定义域名
+  base: './',
   plugins: [react()],
   server: {
     host: '127.0.0.1',
